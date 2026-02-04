@@ -209,6 +209,17 @@ const collaborators = [
         activity: {
             design: "🎨",
         }
+    },
+
+    {
+        name: "Lucas Sens",
+        image: "https://avatars.githubusercontent.com/u/104603408?v=4",
+        link: "https://github.com/LsSens",
+        activity: {
+            code: "💻",
+            bugs_reports: "🐛",
+            maintenance: "🚧",
+        }
     }
 
 // owner: "🧑",

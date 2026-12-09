@@ -44,31 +44,6 @@ const users = [
         image: "https://static-cdn.jtvnw.net/jtv_user_pictures/583fdf0c-0586-4fb8-b617-b778d372798e-profile_image-70x70.png", 
         link: "https://www.twitch.tv/bjamfps"
     },
-    {
-        name: "momentefps",
-        image: "https://static-cdn.jtvnw.net/jtv_user_pictures/7af189c5-b436-4e0c-9799-ac3df0b805ee-profile_image-70x70.jpg", 
-        link: "https://www.twitch.tv/momentefps"
-    },
-    {
-        name: "pacotinhofps",
-        image: "https://static-cdn.jtvnw.net/jtv_user_pictures/bdf021b9-ee44-4798-9024-ddf6242439de-profile_image-70x70.png", 
-        link: "https://www.twitch.tv/pacotinhofps"
-    },
-    {
-        name: "ranhogamer",
-        image: "https://static-cdn.jtvnw.net/jtv_user_pictures/621d0382-1cb8-4b97-82e7-97535fda8e56-profile_image-70x70.png", 
-        link: "https://www.twitch.tv/ranhogamer"
-    },
-    {
-        name: "murilo_rt",
-        image: "https://static-cdn.jtvnw.net/jtv_user_pictures/23be76f9-1cc5-4cc9-9acc-6d592ad3eca8-profile_image-70x70.png", 
-        link: "https://www.twitch.tv/murilo_rt"
-    },
-    {
-        name: "maaferdin",
-        image: "https://static-cdn.jtvnw.net/jtv_user_pictures/8afa113c-6144-4401-a5ea-ed8da1a7b132-profile_image-70x70.png", 
-        link: "https://www.twitch.tv/maaferdin"
-    },
 ]
 
 export default users;

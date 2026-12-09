@@ -23,32 +23,10 @@ collaborators.forEach(collaborators => {
         <img src="${collaborators.image}" alt="${collaborators.name}"/>
       </div>
       <div class="person-info">
-        <a class ="person-name" href="${collaborators.link}" target="_BLANK" rel="noopener noreferrer">
+        <a class ="person-name" href="${collaborators.link}" target="_blank" rel="noopener noreferrer">
           ${collaborators.name}
         </a>
-        <div class="person-activity">
-          <span id="owner">${collaborators.activity.owner}</span>
-          <span id="code">${collaborators.activity.code}</span>
-          <span id="maintenance">${collaborators.activity.maintenance}</span>
-          <span id="bugs">${collaborators.activity.bugs_reports}</span>
-          <span id="design">${collaborators.activity.design}</span>
-          <span id="documentation">${collaborators.activity.documentation}</span>
-          <span id="translation">${collaborators.activity.translation}</span>
-          <span id="mentoring">${collaborators.activity.mentoring}</span>
-        </div>
       </div>
       </div>
     `
 })
-
-function hideEmptySpan() {
-  const spanActivity = document.querySelectorAll(".person-activity span");
-
-  spanActivity.forEach((span) => {
-    if (span.textContent === "undefined") {
-      span.parentNode.removeChild(span)
-    }
-  });
-}
-hideEmptySpan();
-

@@ -17,8 +17,13 @@
   <link rel="canonical" href="https://gamersclub-booster.github.io/" />
   <meta property="og:url" content="https://gamersclub-booster.github.io/" />
   <meta property="og:site_name" content="Gamersclub Booster" />
-  <meta name="twitter:card" content="Extensão para navegadores com o intuito de melhorar a plataforma Gamersclub" />
-  <meta property="og:image" content="assets/img/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://gamersclub-booster.github.io/assets/img/icon_512.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="Logo GamersClub Booster" />
+  <meta name="twitter:image" content="https://gamersclub-booster.github.io/assets/img/icon_512.png" />
   <meta property="twitter:title" content="Gamersclub Booster - a sua extensão para a GamersClub!" />
   <script type="application/ld+json">
       {
@@ -33,21 +38,26 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/icon_16.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon_32.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/img/icon_48.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/icon_256.png" />
   <link rel="shortcut icon" href="assets/img/logo.png" type="image/x-icon" />
+  <meta name="theme-color" content="#090910" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 
 <body class="body">
   <header class="header">
     <div class="container">
-      <div class="logo">
-        <img src="assets/img/Logo.svg" alt="Logo GamersClub Booster" class="logo" />
-      </div>
+      <a href="https://gamersclub-booster.github.io/" class="logo" aria-label="GamersClub Booster">
+        <img src="assets/img/logo-full.png" alt="GamersClub Booster" class="logo-img" width="2048" height="682" />
+      </a>
 
       <div class="box-btn">
         <a href="https://chrome.google.com/webstore/detail/gamersclub-booster/dahnmmlhchpmmlgebpkpaofbefjdlpin"
-          class="btn btn-download" target="_blank" id="btn-download"><i class="fa-solid fa-download"></i>Instalar
-          extensão</a>
+          class="btn btn-download" target="_blank" rel="noopener noreferrer" id="btn-download"><i
+            class="fa-solid fa-download"></i>Instalar extensão</a>
       </div>
     </div>
   </header>
@@ -56,7 +66,7 @@
     <div class="container">
       <section class="home">
         <h1 class="main-title">
-          GamersClub</br>Booster
+          GamersClub<br />Booster
         </h1>
         <h2 class="main-subtitle">
           Extensão desenvolvida para aprimorar a experiência</br>
@@ -86,34 +96,34 @@
 
         <div class="all-browsers">
           <a href="https://chrome.google.com/webstore/detail/gamersclub-booster/dahnmmlhchpmmlgebpkpaofbefjdlpin"
-            class="browser">
+            target="_blank" rel="noopener noreferrer" class="browser">
             <div class="gc-browser">
               <img src="assets/img/browsers/chrome.png" alt="Navegador Chrome" />
               <p>Chrome</p>
             </div>
           </a>
           <a href="https://chrome.google.com/webstore/detail/gamersclub-booster/dahnmmlhchpmmlgebpkpaofbefjdlpin"
-            target="_BLANK" rel="noopener noreferrer" class="browser">
+            target="_blank" rel="noopener noreferrer" class="browser">
             <div class="gc-browser">
               <img src="assets/img/browsers/edge.png" alt="Navegador Edge" />
               <p>Edge</p>
             </div>
           </a>
           <a href="https://chrome.google.com/webstore/detail/gamersclub-booster/dahnmmlhchpmmlgebpkpaofbefjdlpin"
-            target="_BLANK" rel="noopener noreferrer" class="browser">
+            target="_blank" rel="noopener noreferrer" class="browser">
             <div class="gc-browser">
               <img src="assets/img/browsers/opera.png" alt="Navegador Opera" />
               <p>Opera</p>
             </div>
           </a>
           <a href="https://chrome.google.com/webstore/detail/gamersclub-booster/dahnmmlhchpmmlgebpkpaofbefjdlpin"
-            target="_BLANK" rel="noopener noreferrer" class="browser">
+            target="_blank" rel="noopener noreferrer" class="browser">
             <div class="gc-browser">
               <img src="assets/img/browsers/brave.png" alt="Navegador Brave" />
               <p>Brave</p>
             </div>
           </a>
-          <a href="https://addons.mozilla.org/pt-BR/firefox/addon/gamersclub-booster/" target="_BLANK"
+          <a href="https://addons.mozilla.org/pt-BR/firefox/addon/gamersclub-booster/" target="_blank"
             rel="noopener noreferrer" class="browser">
             <div class="gc-browser">
               <img src="assets/img/browsers/firefox.png" alt="Navegador Firefox" />
@@ -227,12 +237,10 @@
       </section>
 
       <section class="section-contributors">
-        <div class="container">
-          <div class="section-title">
-            <h3> Quem faz girar ?</h3>
-          </div>
-          <div class="users-container">
-          </div>
+        <div class="section-title">
+          <h3>Quem faz girar?</h3>
+        </div>
+        <div class="users-container">
         </div>
       </section>
 
@@ -255,9 +263,6 @@
   <script src="./assets/js/browserUser.js"></script>
   <script src="./assets/js/collaborators.js" type="module"></script>
   <script src="./assets/js/render.js" type="module"></script>
-  <script src="https://unpkg.com/@popperjs/core@2"></script>
-  <script src="https://unpkg.com/tippy.js@6"></script>
-  <script src="assets/js/app.js" type="module"></script>
 </body>
 
 </html>

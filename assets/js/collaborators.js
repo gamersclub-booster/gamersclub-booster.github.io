@@ -6,6 +6,60 @@ const collaborators = [
     },
 
     {
+        name: "Caio Felipe",
+        image: "https://avatars.githubusercontent.com/u/28057420?v=4?s=100",
+        link: "https://github.com/caiofelipedossantos",
+    },
+
+    {
+        name: "Pedro Barbosa",
+        image: "https://avatars.githubusercontent.com/u/55454762?v=4?s=100",
+        link: "https://github.com/PedrovlBarbosa",
+    },
+
+    {
+        name: "renanfulas",
+        image: "https://avatars.githubusercontent.com/u/97930521?v=4?s=100",
+        link: "https://github.com/renanfulas",
+    },
+
+    {
+        name: "Lucas Sens",
+        image: "https://avatars.githubusercontent.com/u/104603408?v=4?s=100",
+        link: "https://github.com/LsSens",
+    },
+
+    {
+        name: "Jonas",
+        image: "https://avatars.githubusercontent.com/u/24740151?v=4?s=100",
+        link: "https://github.com/jonasbpa",
+    },
+
+    {
+        name: "Paulo Júnior",
+        image: "https://avatars.githubusercontent.com/u/73448096?v=4?s=100",
+        link: "https://github.com/N7z",
+    },
+
+    {
+        name: "Luis Henrique Ferreira",
+        image: "https://avatars.githubusercontent.com/u/55749809?v=4?s=100",
+        link: "https://github.com/luishferreira",
+    },
+
+    {
+        name: "Cristiano Mafra Junior",
+        image: "https://avatars.githubusercontent.com/u/142639425?v=4?s=100",
+        link: "https://github.com/CristianoMafraJunior",
+    },
+
+    {
+        name: "Gustavo Flores",
+        image: "https://avatars.githubusercontent.com/u/83480815?v=4?s=100",
+        link: "https://github.com/gustavobtflores",
+    },
+
+    {
         name: "Jorge Brunneto",
         image: "https://avatars.githubusercontent.com/u/5823077?v=4?s=100",
         link: "https://jorgebrunetto.com.br/",
@@ -129,60 +183,6 @@ const collaborators = [
         name: "Breno Ribeiro",
         image: "https://avatars.githubusercontent.com/u/72760932?v=4",
         link: "https://github.com/brenordev",
-    },
-
-    {
-        name: "Pedro Barbosa",
-        image: "https://avatars.githubusercontent.com/u/55454762?v=4?s=100",
-        link: "https://github.com/PedrovlBarbosa",
-    },
-
-    {
-        name: "renanfulas",
-        image: "https://avatars.githubusercontent.com/u/97930521?v=4?s=100",
-        link: "https://github.com/renanfulas",
-    },
-
-    {
-        name: "Lucas Sens",
-        image: "https://avatars.githubusercontent.com/u/104603408?v=4?s=100",
-        link: "https://github.com/LsSens",
-    },
-
-    {
-        name: "Caio Felipe",
-        image: "https://avatars.githubusercontent.com/u/28057420?v=4?s=100",
-        link: "https://github.com/caiofelipedossantos",
-    },
-
-    {
-        name: "Jonas",
-        image: "https://avatars.githubusercontent.com/u/24740151?v=4?s=100",
-        link: "https://github.com/jonasbpa",
-    },
-
-    {
-        name: "Paulo Júnior",
-        image: "https://avatars.githubusercontent.com/u/73448096?v=4?s=100",
-        link: "https://github.com/N7z",
-    },
-
-    {
-        name: "Luis Henrique Ferreira",
-        image: "https://avatars.githubusercontent.com/u/55749809?v=4?s=100",
-        link: "https://github.com/luishferreira",
-    },
-
-    {
-        name: "Cristiano Mafra Junior",
-        image: "https://avatars.githubusercontent.com/u/142639425?v=4?s=100",
-        link: "https://github.com/CristianoMafraJunior",
-    },
-
-    {
-        name: "Gustavo Flores",
-        image: "https://avatars.githubusercontent.com/u/83480815?v=4?s=100",
-        link: "https://github.com/gustavobtflores",
     },
 ]
 

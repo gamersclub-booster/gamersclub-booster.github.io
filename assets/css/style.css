@@ -366,17 +366,6 @@ body {
   text-decoration: underline;
 }
 
-.person-activity {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-  padding: 4px 0;
-  border-top: 1px solid #222831;
-  cursor: default;
-  overflow: hidden;
-}
-
 .footer {
   height: 80px;
   display: flex;
